@@ -16,6 +16,12 @@
 
 ---
 
+## 📸 Screenshots
+
+| Focus mode | Pet for sparks ✦ | Settings |
+|:--:|:--:|:--:|
+| <img src="assets/screenshot-focus.png" alt="Focus session with the Lumewing pal" width="230"> | <img src="assets/screenshot-sparks.png" alt="Petting the pal for sparks" width="230"> | <img src="assets/screenshot-settings.png" alt="Settings panel open" width="230"> |
+
 ## ✨ What it does
 
 - **Pomodoro timer** with Focus and Break phases (default 25 / 5 minutes, adjustable in Settings ⚙️). Break auto-starts after a focus session; you start each focus session yourself.
